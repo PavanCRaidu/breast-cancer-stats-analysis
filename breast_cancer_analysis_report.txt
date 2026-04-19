@@ -1,0 +1,141 @@
+========================================================================
+  BREAST CANCER WISCONSIN - STATISTICAL ANALYSIS REPORT
+========================================================================
+  Dataset : data.csv
+  Shape   : 569 rows x 35 columns
+  Malignant (M): 212   Benign (B): 357
+
+------------------------------------------------------------------------
+  1. DATASET COLUMNS
+------------------------------------------------------------------------
+    id
+    diagnosis
+    radius_mean
+    texture_mean
+    perimeter_mean
+    area_mean
+    smoothness_mean
+    compactness_mean
+    concavity_mean
+    concave points_mean
+    symmetry_mean
+    fractal_dimension_mean
+    radius_se
+    texture_se
+    perimeter_se
+    area_se
+    smoothness_se
+    compactness_se
+    concavity_se
+    concave points_se
+    symmetry_se
+    fractal_dimension_se
+    radius_worst
+    texture_worst
+    perimeter_worst
+    area_worst
+    smoothness_worst
+    compactness_worst
+    concavity_worst
+    concave points_worst
+    symmetry_worst
+    fractal_dimension_worst
+    Worst_Area_Mean
+    Radius_Texture_Index
+    MalignancyRiskScore
+
+------------------------------------------------------------------------
+  2. MISSING VALUES (post-imputation)
+------------------------------------------------------------------------
+  Remaining missing values: 0
+
+------------------------------------------------------------------------
+  3. ENGINEERED FEATURES
+------------------------------------------------------------------------
+  Worst_Area_Mean: mean=767.7361  std=456.1787  min=164.3500  max=3377.5000
+  Radius_Texture_Index: mean=277.4094  std=109.3166  min=93.7548  max=720.3234
+
+------------------------------------------------------------------------
+  4. KEY FEATURE STATISTICS
+------------------------------------------------------------------------
+
+  radius_mean:
+    Mean    manual: 14.127292  pandas: 14.127292
+    Median  manual: 13.370000  pandas: 13.370000
+    Mode    manual: 12.340000  pandas: 12.340000
+    Min     manual: 6.981000  pandas: 6.981000
+    Max     manual: 28.110000  pandas: 28.110000
+
+  area_mean:
+    Mean    manual: 654.889104  pandas: 654.889104
+    Median  manual: 551.100000  pandas: 551.100000
+    Mode    manual: 512.200000  pandas: 512.200000
+    Min     manual: 143.500000  pandas: 143.500000
+    Max     manual: 2501.000000  pandas: 2501.000000
+
+  compactness_mean:
+    Mean    manual: 0.104341  pandas: 0.104341
+    Median  manual: 0.092630  pandas: 0.092630
+    Mode    manual: 0.120600  pandas: 0.114700
+    Min     manual: 0.019380  pandas: 0.019380
+    Max     manual: 0.345400  pandas: 0.345400
+
+  concavity_mean:
+    Mean    manual: 0.088799  pandas: 0.088799
+    Median  manual: 0.061540  pandas: 0.061540
+    Mode    manual: 0.000000  pandas: 0.000000
+    Min     manual: 0.000000  pandas: 0.000000
+    Max     manual: 0.426800  pandas: 0.426800
+
+------------------------------------------------------------------------
+  5. STATISTICS BY DIAGNOSIS
+------------------------------------------------------------------------
+
+  Benign (B) - n=357
+    radius_mean             mean= 12.1465  median= 12.2000
+    area_mean               mean=462.7902  median=458.4000
+    compactness_mean        mean=  0.0801  median=  0.0753
+    concavity_mean          mean=  0.0461  median=  0.0371
+
+  Malignant (M) - n=212
+    radius_mean             mean= 17.4628  median= 17.3250
+    area_mean               mean=978.3764  median=932.0000
+    compactness_mean        mean=  0.1452  median=  0.1323
+    concavity_mean          mean=  0.1608  median=  0.1513
+
+------------------------------------------------------------------------
+  6. REDUCE CROSS-VALIDATION
+------------------------------------------------------------------------
+  radius_mean:
+    Mean   reduce=14.127292  loop=14.127292  pandas=14.127292
+    Median reduce=13.370000  loop=13.370000  pandas=13.370000
+  area_mean:
+    Mean   reduce=654.889104  loop=654.889104  pandas=654.889104
+    Median reduce=551.100000  loop=551.100000  pandas=551.100000
+  compactness_mean:
+    Mean   reduce=0.104341  loop=0.104341  pandas=0.104341
+    Median reduce=0.092630  loop=0.092630  pandas=0.092630
+  concavity_mean:
+    Mean   reduce=0.088799  loop=0.088799  pandas=0.088799
+    Median reduce=0.061540  loop=0.061540  pandas=0.061540
+
+------------------------------------------------------------------------
+  7. MALIGNANCY RISK SCORE DISTRIBUTION
+------------------------------------------------------------------------
+  MINIMAL     :  256 samples (45.0%)
+  LOW         :  128 samples (22.5%)
+  VERY HIGH   :   77 samples (13.5%)
+  HIGH        :   60 samples (10.5%)
+  MODERATE    :   48 samples (8.4%)
+  Unique levels (set): ['HIGH', 'LOW', 'MINIMAL', 'MODERATE', 'VERY HIGH']
+
+------------------------------------------------------------------------
+  8. RADIUS ABOVE MEAN
+------------------------------------------------------------------------
+  radius_mean mean : 14.1273
+  area_worst mean  : 880.5831
+  Samples above both means: 177
+
+========================================================================
+  END OF REPORT
+========================================================================
